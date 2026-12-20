@@ -3,7 +3,7 @@
 ## Original subtitle project
 
 - Project: https://github.com/vixen256/subtitles
-- Original license: Unlicense; retained in the root LICENSE.
+- Original license: Unlicense; retained in [LICENSE.upstream](LICENSE.upstream).
 - This project rebuilds the EDF5 subtitle runtime and retains the original project's attribution. Game resources are not included.
 
 ## Dear ImGui

@@ -64,6 +64,6 @@ powershell -ExecutionPolicy Bypass -File .\tools\build.ps1 -Toolchain 'C:\msys64
 
 ## 来源与许可
 
-原字幕项目：[vixen256/subtitles](https://github.com/vixen256/subtitles)；MOD 页面：[Nexus Mods](https://www.nexusmods.com/earthdefenseforce5/mods/229)。本项目代码沿用 [Unlicense](LICENSE)，第三方代码遵守其各自许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+原字幕项目：[vixen256/subtitles](https://github.com/vixen256/subtitles)；MOD 页面：[Nexus Mods](https://www.nexusmods.com/earthdefenseforce5/mods/229)。上游项目采用 [Unlicense](LICENSE.upstream)。本项目原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 许可。第三方内容保留各自的许可条款。此前已按 Unlicense 发布的内容仍适用原授权。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 仓库只提供源码、配置、构建脚本和说明。游戏文件、字幕表、语音、字体、ModLoader 二进制及语言发布包需自行从合法安装或对应原发布页取得。
